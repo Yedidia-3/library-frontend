@@ -13,10 +13,11 @@ function LibraryMain() {
   return (
     <div className="px-4 py-8">
       <LibraryHeader />
-      <main className="mx-auto mt-10 max-w-xl border-4 border-black bg-white p-6 text-left shadow-[8px_8px_0_0_#000]">
-        <h2 className="mb-6 text-4xl font-black uppercase">Welcoming Page</h2>
+      <main className="mx-auto mt-10 max-w-xl border-4 border-navy bg-white p-6 text-left shadow-[8px_8px_0_0_#1e3e6d]">
+        <h2 className="mb-2 text-4xl font-black uppercase text-ink">Welcoming Page</h2>
+        <p className="mb-6 font-bold text-laurel">Competence &amp; Dignity</p>
         <LibraryButton buttonLabel="Increment" buttonAction={incrementNumber} />
-        <div className="mt-6 border-4 border-black bg-[#b8ff5a] px-4 py-3 font-black">
+        <div className="mt-6 border-4 border-navy bg-sun px-4 py-3 font-black text-ink">
           Increment value is {count}
         </div>
       </main>

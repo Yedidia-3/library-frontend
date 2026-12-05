@@ -30,10 +30,15 @@ function LibraryHeader() {
     // ]
 
   const linkClass =
-    "border-4 border-black bg-white px-4 py-2 font-black uppercase text-black no-underline shadow-[4px_4px_0_0_#000] active:translate-x-1 active:translate-y-1 active:shadow-none";
+    "border-4 border-navy bg-white px-4 py-2 font-black uppercase text-navy no-underline shadow-[4px_4px_0_0_#1e3e6d] active:translate-x-1 active:translate-y-1 active:shadow-none";
 
   return (
-    <aside className="flex flex-wrap justify-center gap-4">
+    <aside className="flex flex-wrap items-center justify-center gap-4">
+      <img
+        src="/jericho-logo.png"
+        alt="Jericho School"
+        className="h-16 w-16 border-4 border-navy bg-black object-contain shadow-[4px_4px_0_0_#1e3e6d]"
+      />
       <Link to="/main" className={linkClass}>Dashboard</Link>
       <Link to="/" className={linkClass}>Login</Link>
       <Link to="/office" className={linkClass}>Office</Link>

@@ -5,7 +5,7 @@ import LibraryMain from './components/LibraryMain'
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#ffe14d] text-black">
+    <div className="min-h-screen bg-canvas text-ink">
       <Routes>
         <Route path="/" element={<LibraryLogin />} />
         <Route path="/office" element={<Office />} />

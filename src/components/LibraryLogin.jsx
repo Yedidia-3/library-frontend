@@ -24,15 +24,20 @@ function LibraryLogin() {
   }
 
   const cardClass =
-    "mx-auto mt-24 max-w-md border-4 border-black bg-white p-6 text-left shadow-[8px_8px_0_0_#000]";
-  const fieldClass = "mb-4 block";
-  const inputClass = "mt-1 w-full border-4 border-black px-3 py-2 font-bold outline-none";
+    "mx-auto mt-10 max-w-md border-4 border-navy bg-white p-6 text-left shadow-[8px_8px_0_0_#1e3e6d]";
+  const fieldClass = "mb-4 block font-bold text-navy";
+  const inputClass = "mt-1 w-full border-4 border-navy bg-white px-3 py-2 font-bold text-ink outline-none";
 
   return (
-    <>
+    <div className="px-4 py-10">
+      <img
+        src="/jericho-logo.png"
+        alt="Jericho School"
+        className="mx-auto mb-6 h-36 w-36 border-4 border-navy bg-black object-contain shadow-[8px_8px_0_0_#1e3e6d]"
+      />
       {hasAccount ? (
         <div className={cardClass}>
-          <h1 className="mb-6 text-center text-5xl font-black uppercase">Sign In</h1>
+          <h1 className="mb-6 text-center text-5xl font-black uppercase text-ink">Sign In</h1>
           <label className={fieldClass}>
             UserName:
             <input
@@ -57,7 +62,7 @@ function LibraryLogin() {
         </div>
       ) : (
         <div className={cardClass}>
-          <h1 className="mb-6 text-center text-5xl font-black uppercase">Sign Up</h1>
+          <h1 className="mb-6 text-center text-5xl font-black uppercase text-ink">Sign Up</h1>
           <label className={fieldClass}>
             Student ID:
             <input
@@ -89,7 +94,7 @@ function LibraryLogin() {
           </div>
         </div>
       )}
-    </>
+    </div>
   )
 }
 

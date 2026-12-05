@@ -49,30 +49,30 @@ function Office() {
         );
     });
 
-    const cellClass = "border-4 border-black px-3 py-3 font-bold";
+    const cellClass = "border-4 border-navy px-3 py-3 font-bold text-ink";
 
     return (
         <div className="px-4 py-8">
             <LibraryHeader />
-            <h1 className="my-8 text-center text-5xl font-black uppercase">Offices</h1>
-            <div className="mx-auto mb-6 max-w-4xl border-4 border-black bg-white p-5 shadow-[8px_8px_0_0_#000]">
-                <label className="mb-2 block text-sm font-black uppercase" htmlFor="office-search">Search</label>
+            <h1 className="my-8 text-center text-5xl font-black uppercase text-ink">Offices</h1>
+            <div className="mx-auto mb-6 max-w-4xl border-4 border-navy bg-white p-5 shadow-[8px_8px_0_0_#1e3e6d]">
+                <label className="mb-2 block text-sm font-black uppercase text-navy" htmlFor="office-search">Search</label>
                 <input
                     id="office-search"
                     type="text"
-                    className="w-full border-4 border-black bg-white px-3 py-2 font-bold outline-none"
+                    className="w-full border-4 border-navy bg-white px-3 py-2 font-bold text-ink outline-none"
                     placeholder="Search by office name or number"
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
                 />
             </div>
-            <div className="mx-auto max-w-4xl overflow-x-auto border-4 border-black bg-white shadow-[8px_8px_0_0_#000]">
+            <div className="mx-auto max-w-4xl overflow-x-auto border-4 border-navy bg-white shadow-[8px_8px_0_0_#1e3e6d]">
                 <table className="w-full border-collapse text-left">
                     <thead>
-                        <tr className="bg-black text-white">
-                            <th className="border-4 border-black px-3 py-2 font-black uppercase">Office name</th>
-                            <th className="border-4 border-black px-3 py-2 font-black uppercase">Office number</th>
-                            <th className="border-4 border-black px-3 py-2 font-black uppercase">Action</th>
+                        <tr className="bg-ink text-white">
+                            <th className="border-4 border-navy px-3 py-2 font-black uppercase">Office name</th>
+                            <th className="border-4 border-navy px-3 py-2 font-black uppercase">Office number</th>
+                            <th className="border-4 border-navy px-3 py-2 font-black uppercase">Action</th>
                         </tr>
                     </thead>
                     <tbody>
