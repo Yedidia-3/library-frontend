@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import axios from 'axios';
 import LibraryButton from './LibraryButton';
 import LibraryHeader from './LibraryHeader';
@@ -49,35 +49,38 @@ function Office() {
         );
     });
 
+    const cellClass = "border-4 border-black px-3 py-3 font-bold";
+
     return (
-        <div className="office-page">
+        <div className="px-4 py-8">
             <LibraryHeader />
-            <h1>Offices</h1>
-            <div className="neo-panel office-search">
-                <label htmlFor="office-search">Search</label>
+            <h1 className="my-8 text-center text-5xl font-black uppercase">Offices</h1>
+            <div className="mx-auto mb-6 max-w-4xl border-4 border-black bg-white p-5 shadow-[8px_8px_0_0_#000]">
+                <label className="mb-2 block text-sm font-black uppercase" htmlFor="office-search">Search</label>
                 <input
                     id="office-search"
                     type="text"
+                    className="w-full border-4 border-black bg-white px-3 py-2 font-bold outline-none"
                     placeholder="Search by office name or number"
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
                 />
             </div>
-            <div className="neo-panel">
-                <table className="office-table">
+            <div className="mx-auto max-w-4xl overflow-x-auto border-4 border-black bg-white shadow-[8px_8px_0_0_#000]">
+                <table className="w-full border-collapse text-left">
                     <thead>
-                        <tr>
-                            <th>Office name</th>
-                            <th>Office number</th>
-                            <th>Action</th>
+                        <tr className="bg-black text-white">
+                            <th className="border-4 border-black px-3 py-2 font-black uppercase">Office name</th>
+                            <th className="border-4 border-black px-3 py-2 font-black uppercase">Office number</th>
+                            <th className="border-4 border-black px-3 py-2 font-black uppercase">Action</th>
                         </tr>
                     </thead>
                     <tbody>
                         {visibleOffices.map((office) => (
                             <tr key={office.id}>
-                                <td>{office.name}</td>
-                                <td>{office.officeNumber}</td>
-                                <td className="office-actions">
+                                <td className={cellClass}>{office.name}</td>
+                                <td className={cellClass}>{office.officeNumber}</td>
+                                <td className={`${cellClass} flex flex-wrap gap-3`}>
                                     <LibraryButton buttonLabel="Update" buttonAction={() => {}} />
                                     <LibraryButton
                                         buttonLabel="Delete"
@@ -88,7 +91,7 @@ function Office() {
                         ))}
                         {visibleOffices.length === 0 && (
                             <tr>
-                                <td colSpan="3">No offices found</td>
+                                <td className={cellClass} colSpan="3">No offices found</td>
                             </tr>
                         )}
                     </tbody>

@@ -1,8 +1,6 @@
-import React from 'react'
-import { Link, Route, Routes } from 'react-router';
+import { Link } from 'react-router';
 
-function LibraryHeader({LibraryHeader, submenue}) {
-
+function LibraryHeader() {
     // const LibraryHeader = "LIBRARY MANAGEMENT SYSTEM";
     // const TitleOfList = "The list of available books";
 
@@ -30,25 +28,16 @@ function LibraryHeader({LibraryHeader, submenue}) {
     //     }
 
     // ]
-  return (
-    // <div>
-    //     <h1>{LibraryHeader}</h1>
-    //     <div>
-    //         <h2>{TitleOfList}</h2>
-    //         <ol>
-    //             {books.map(book => <li key={book.code}> The book name is {book.name} and this is the price {book.price}</li>)}
-    //         </ol>
-    //         <div>The total price for {books.length} is {books.reduce((total, book) => total+book.price, 0)}
-    //         </div>
-    //     </div>
-    // </div>
 
-        <aside>
-            <Link to="/main" style={{marginRight: "20px"}}>Dashboard</Link>
-            <Link to="/" style={{marginRight: "20px"}}>Login</Link>
-            <Link to="/office" style={{marginRight: "20px"}}>Office</Link>
-        </aside>
-    
+  const linkClass =
+    "border-4 border-black bg-white px-4 py-2 font-black uppercase text-black no-underline shadow-[4px_4px_0_0_#000] active:translate-x-1 active:translate-y-1 active:shadow-none";
+
+  return (
+    <aside className="flex flex-wrap justify-center gap-4">
+      <Link to="/main" className={linkClass}>Dashboard</Link>
+      <Link to="/" className={linkClass}>Login</Link>
+      <Link to="/office" className={linkClass}>Office</Link>
+    </aside>
   )
 }
 
